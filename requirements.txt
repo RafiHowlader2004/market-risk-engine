@@ -1,4 +1,5 @@
 pandas
+numpy
 yfinance
 psycopg2-binary
 python-dotenv
